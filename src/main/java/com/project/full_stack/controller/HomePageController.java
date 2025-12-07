@@ -9,8 +9,10 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/")
 public class HomePageController {
+
     @Autowired
-    HomePageService homePageService;
+    HomePageService homePageService = new HomePageService();
+
     @GetMapping
     public String homePage(){
         return homePageService.getHomePageContent();
