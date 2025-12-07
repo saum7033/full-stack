@@ -5,6 +5,7 @@ import org.springframework.stereotype.Service;
 @Service
 
 public class HomePageService {
+
     public String getHomePageContent(){
         return "This is Home Page";
     }
